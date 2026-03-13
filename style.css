@@ -1,0 +1,83 @@
+/* Основні стилі */
+body {
+    font-family: 'Courier New', Courier, monospace; /* Хакерський шрифт */
+    background-color: #0d0d0d; /* Майже чорний */
+    color: #f0f0f0; /* Світло-сірий text */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.2); /* Зелене світіння */
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* Шапка */
+.profile-pic img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #00ff00; /* Зелена рамка */
+}
+
+h1 {
+    font-size: 1.5em;
+    margin: 10px 0 5px;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 0.9em;
+    margin-bottom: 20px;
+}
+
+/* Скіли та проекти */
+h2 {
+    font-size: 1.2em;
+    border-bottom: 1px solid #00ff00;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 10px 0;
+    font-size: 1em;
+}
+
+.project-card {
+    background: #262626;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* Кнопка */
+.btn {
+    display: inline-block;
+    background-color: #00ff00; /* Зелена кнопка */
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 25px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #00cc00;
+}
